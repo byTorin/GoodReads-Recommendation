@@ -1,0 +1,21 @@
+# Data
+data/
+*.parquet
+*.npz
+*.pkl
+*.csv
+*.json
+*.json.gz
+
+# IDE
+.vscode/
+
+# VENV
+venv/
+.env
+
+# Python
+__pycache__/
+
+# OS Files
+.DS_Store
